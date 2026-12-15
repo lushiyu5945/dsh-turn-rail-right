@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Turn rail on the right",
+    "description": "Moves the conversation turn-navigation rail from the left edge to the right edge of the chat, mirroring its ticks and hover preview.",
+    "detail": "docs/DETAIL.md"
+  }
+}
