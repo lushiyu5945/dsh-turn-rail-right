@@ -1,6 +1,6 @@
 {
   "name": "dsh-turn-rail-right",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Moves the DeepSeek Harness conversation turn-navigation rail to the right edge of the chat.",
   "license": "MIT",
   "author": "lushiyu5945",

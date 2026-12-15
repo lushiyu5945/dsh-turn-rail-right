@@ -1,8 +1,8 @@
 # dsh-turn-rail-right
 
-把 DeepSeek Harness 网页版对话的轮次导航条从聊天区左边缘移到右边缘：刻度贴右、激活刻度向左伸展、悬停预览在导航条左侧展开。会话面板（Session panel）打开时，导航条会自动隐藏。
+把 DeepSeek Harness 网页版对话的轮次导航条从聊天区左边缘移到右边缘：刻度贴右、激活刻度向左伸展、悬停预览在导航条左侧展开。聊天区右侧的留白放不下导航条时，它会自动隐藏。
 
-Moves the conversation turn-navigation rail of the DeepSeek Harness web app from the left edge of the chat to the right edge. Ticks align right, the active tick grows leftwards, and the hover preview opens to the left. The rail hides while the Session panel is open.
+Moves the conversation turn-navigation rail of the DeepSeek Harness web app from the left edge of the chat to the right edge. Ticks align right, the active tick grows leftwards, and the hover preview opens to the left. The rail hides when the chat's end gutter is too narrow to hold it.
 
 ## Install
 

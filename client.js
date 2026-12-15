@@ -12,6 +12,18 @@ div[class$="_slot"]:has(> nav[class$="_frame"]) {
   align-self: flex-end !important;
 }
 
+/* Keep the rail visible in the end gutter even while the Session panel reserves
+   its width, as long as the gutter still fits the rail. */
+div[class$="_slot"]:has(> nav[class$="_frame"]) > nav[class$="_frame"] {
+  display: block !important;
+}
+
+@container (width < 48px) {
+  div[class$="_slot"]:has(> nav[class$="_frame"]) > nav[class$="_frame"] {
+    display: none !important;
+  }
+}
+
 /* Mirror the rail's 12px inset from the start edge. */
 div[class$="_slot"]:has(> nav[class$="_frame"]) > nav[class$="_frame"] {
   left: auto !important;
@@ -45,11 +57,6 @@ div[class$="_slot"]:has(> nav[class$="_frame"]) > nav[class$="_frame"] > div[rol
     opacity: 1;
     transform: translateX(0);
   }
-}
-
-/* The Session panel owns the end edge while it is open. */
-[data-conversation-content]:has(aside[data-session-panel]) div[class$="_slot"]:has(> nav[class$="_frame"]) > nav[class$="_frame"] {
-  display: none !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
